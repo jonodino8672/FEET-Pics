@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# F.E.E.T. Pics compiled release files
+/FEETPicks.deps.json
+/FEETPicks.dll
+/FEETPicks.exe
+/FEETPicks.pdb
+/FEETPicks.runtimeconfig.dev.json
+/FEETPicks.runtimeconfig.json
