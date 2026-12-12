@@ -7,29 +7,7 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Button x:Name="ChickenButton"
-            Content="CHICKEN"
-            Width="150"
-            Height="50"
-            VerticalAlignment="Bottom"
-            Click="ChickenButton_Click"/>
-        <Image x:Name="PhotoDisplay"
-       Width="400"
-       Height="250"
-       Stretch="Uniform"/>
-        <Button x:Name="Next"
-                Content="Next"
-                Width="150"
-                Height="50"
-                VerticalAlignment="Bottom"
-                HorizontalAlignment="Right"
-                Click="Next_ButtonClick"/>
-        <Button x:Name="Back"
-        Content="Back"
-        Width="150"
-        Height="50"
-        VerticalAlignment="Bottom"
-        HorizontalAlignment="Left"
-        Click="Back_ButtonClick"/>
+        <Frame x:Name="SceneHost"
+         NavigationUIVisibility="Hidden"/>
     </Grid>
 </Window>
