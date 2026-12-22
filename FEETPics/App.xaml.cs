@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace FEETPicks
+namespace FEETPics
 {
     /// <summary>
     /// Interaction logic for App.xaml

@@ -1,19 +1,6 @@
-﻿using System.IO;
-using System.Security.Cryptography.X509Certificates;
-using System.Text;
-using System.Threading.Channels;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
-using System.Xml.Linq;
+﻿using System.Windows;
 
-namespace FEETPicks
+namespace FEETPics
 {
     public partial class MainWindow : Window
     {
@@ -27,7 +14,7 @@ namespace FEETPicks
         public void FullScreenToggle()
         {
             
-            if (FullScreenStatus == false)
+            if (!FullScreenStatus)
             {
                 PreviousWindowState = WindowState;
                 FullScreenStatus = true;
@@ -50,15 +37,16 @@ namespace FEETPicks
         public void GoToSetup()
         {
             SceneHost.Navigate(new Pages.Setup());
-            if (FullScreenStatus == true)
+            if (FullScreenStatus)
             {
                 FullScreenToggle();
             }
         }
         public void GoToSlideshow()
         {
-            if (AppState.ImagePaths.Count == 0)
+            if (AppState.MediaItems.Count < 1)
             {
+                MessageBox.Show("Error code 2. No media has been loaded.");
                 return;
             }
             if (!FullScreenStatus)
